@@ -91,6 +91,8 @@
 /* Prevent the distillation card from stretching to match its neighboring grid card. */
 .special-project-card[data-project="distillation"]{align-self:start;height:fit-content;padding:1.1rem 1.25rem}
 .special-project-card[data-project="distillation"] .research-info{display:block;width:100%}
+.special-project-card[data-project="distillation"] .distillation-figure-image{display:block;width:100%;height:auto;max-width:100%;margin:.65rem 0 .85rem;border:1px solid #e5e5e5;border-radius:8px;background:#fff}
+
 .special-project-card[data-project="distillation"] .research-stats{gap:1.25rem;margin:.4rem 0 .65rem;padding-top:0}
 .special-project-card[data-project="distillation"] .research-status{margin-top:.65rem}
 
