@@ -124,7 +124,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 utnChatbot: ["UTN Student Support Chatbot", "View on Hugging Face"],
                 plotcraft: ["PlotCraft: Scientific Figure Generation from Text", "View on GitHub", "Test on Hugging Face"],
                 authorship: ["LLM Authorship Verification on German Texts", "View on GitHub"],
-                distillation: ["Online Model Distillation for Semantic Operations", ["SFT", "Full Fine-tuning"], ["PEFT", "Efficient Fine-tuning"], "Ongoing"],
+                distillation: ["Online Model Distillation for Semantic Operators", ["SFT", "Full Fine-tuning"], ["PEFT", "Efficient Fine-tuning"], "Ongoing"],
                 captcha: ["CNN-Transformer CAPTCHA Solver", ["81.95%", "Sequence Accuracy"], ["94.6%", "Character-Level Accuracy"], ["5.43%", "LER"]],
                 inkPuzzle: ["Ink Puzzle — Unlimited LinkedIn Games", "Open Website"]
             },
@@ -161,7 +161,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 utnChatbot: ["UTN Student Support Chatbot", "Auf Hugging Face ansehen"],
                 plotcraft: ["PlotCraft: Wissenschaftliche Abbildungen aus Text generieren", "Auf GitHub ansehen", "Auf Hugging Face testen"],
                 authorship: ["LLM-Autorschaftsverifikation für deutsche Texte", "Auf GitHub ansehen"],
-                distillation: ["Online Model Distillation für semantische Operationen", ["SFT", "Vollständiges Fine-Tuning"], ["PEFT", "Effizientes Fine-Tuning"], "Laufend"],
+                distillation: ["Online Model Distillation für semantische Operatoren", ["SFT", "Vollständiges Fine-Tuning"], ["PEFT", "Effizientes Fine-Tuning"], "Laufend"],
                 captcha: ["CNN-Transformer CAPTCHA-Solver", ["81,95 %", "Sequenzgenauigkeit"], ["94,6 %", "Zeichenebengenauigkeit"], ["5,43 %", "LER"]],
                 inkPuzzle: ["Ink Puzzle — Unbegrenzte LinkedIn-Spiele", "Website öffnen"]
             },
